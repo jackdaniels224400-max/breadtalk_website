@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script src="script.js"></script>
+</head>
+<body onload="showPopup()">
+    
+    <header>
+         <div class="logo">
+            <h1>Bread Talk</h1>
+         </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menue</a></li>
+                <li><a href="drink.html">Drink</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="shop">
+            <a href="cart.html" class="shopBtn">Shop Now</a>
+            <a href="logi" class="lgbtn">
+                <i class="fa-solid fa-circle-user"></i>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h2>Welcome to Breaktalk</h2>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facilis, eos?</p>
+                <a href="#" class="btn">Explor Menu</a>
+            </div>
+        </section>
+
+        <section class="why">
+            <h2>Why choose Us?</h2>
+        <div class="cards">
+                
+            <div class="card">
+                <img src="image/pexels-ash-craig-122861-376464.jpg" alt="">
+                <h3>Artisan Bread</h3>
+                <p>
+                    Handcrafted breads made with tradional techniques and fresh ingredients.
+                </p>
+                <a href="#" class="btn">View More</a>
+            </div>
+            <div class="card">
+                <img src="image/pexels-foodie-factor-162291-566566.jpg" alt="">
+                <h3>Sweet Pastries</h3>
+                <p>
+                     Indlge in our freshly baked Pastries with delightful flavors.
+                </p>
+                <a href="#" class="btn">View More</a>
+            </div>
+            <div class="card">
+                <img src="image/pexels-vanmalidate-769289.jpg" alt="">
+                <h3>Custom Cakes </h3>
+                <p>
+                    Special cakes made to order for your celebrations and events.
+                </p>
+                <a href="#" class="btn">View More</a>
+            </div>
+         </div>
+        </section>
+
+        <!-- visit us -->
+
+        <section class="visit">
+            <div class="visit-text">
+                <h2>Visit us Today</h2>
+                <p>Come experience our bakery in person.We're always happy to see you.</p>
+                <a href="#" class="btn">Visit Us</a>
+            </div>
+            <div class="visit-images">
+                <img src="image/pexels-vanmalidate-769289.jpg" alt="">
+                <img src="image/pexels-robinstickel-70497.jpg" alt="">
+            </div>
+         
+        </section>
+    </main>
+
+    <!-- <footer></footer> -->
+
+    <footer>
+        <p>&copy;2025 Bakery . All Right Reserved.</p>
+    </footer>
+
+    <div class="modal" id="popup">
+        <span class="closebtn" onclick="closePopup()">&times;</span>
+        <h2>Get 10% off Your First Purchase Item</h2>
+        <p>Sign up with your email to receive the discount code</p>
+        <form>
+            <input type="email" name="email" id="email" placeholder="Enter your email" required>
+            <button type="button" class="SubmitBtn"  onclick="submitEmail()">Subscribe</button>
+        </form>
+    </div>
+</body>
+</html>
